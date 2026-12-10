@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:50:25.732Z",
+  "updatedAt": "2026-12-10T19:51:38.509Z",
   "settings": {
     "name": {
       "en": "Mohammed Hashem"
@@ -48,7 +48,7 @@
       "fontMono": "JetBrains Mono"
     },
     "analytics": {
-      "goatcounterCode": "e2e-phase3-check"
+      "goatcounterCode": ""
     },
     "seo": {
       "description": {
