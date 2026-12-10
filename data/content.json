@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:21:15.611Z",
+  "updatedAt": "2026-12-10T17:25:57.158Z",
   "settings": {
     "name": {
       "en": "Mohammed Hashem"
@@ -48,14 +48,14 @@
       "fontMono": "JetBrains Mono"
     },
     "analytics": {
-      "goatcounterCode": ""
+      "goatcounterCode": "e2e-phase3-check"
     },
     "seo": {
       "description": {
-        "en": "Portfolio of Mohammed Hashem, an engineering student aiming for F1 aerodynamics: F1 in Schools cars, CAD, CFD and engineering projects."
+        "en": "Real E2E Phase 3 check 202612101725 (test site)."
       },
       "ogImage": "",
-      "siteUrl": "https://frosty-ksa.github.io/"
+      "siteUrl": "https://frosty-ksa.github.io/portfolio-test/"
     },
     "heroStats": [
       {
