@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T17:27:36.423Z",
+  "updatedAt": "2026-12-10T17:32:27.111Z",
   "settings": {
     "name": {
       "en": "Mohammed Hashem"
@@ -767,12 +767,78 @@
           "en": ""
         }
       },
-      "gallery": [],
+      "gallery": [
+        {
+          "id": "g_7qslywau",
+          "asset": "assets/img/q-photo-74f29cdf.jpg",
+          "alt": {
+            "en": "Real E2E test photo (generated test pattern)"
+          },
+          "caption": {
+            "en": ""
+          },
+          "kind": "photo"
+        }
+      ],
       "models": [],
       "documents": [],
       "videos": [],
-      "comparisons": [],
-      "charts": [],
+      "comparisons": [
+        {
+          "id": "cmp_yks4kprc",
+          "before": "assets/img/cu-a-33af4d5f.png",
+          "after": "assets/img/cu-b-c30d9b4b.png",
+          "alt": {
+            "en": "Real E2E test comparison of two generated patterns"
+          },
+          "labelBefore": {
+            "en": "Before"
+          },
+          "labelAfter": {
+            "en": "After"
+          },
+          "caption": {
+            "en": "Real E2E comparison caption"
+          }
+        }
+      ],
+      "charts": [
+        {
+          "id": "ch_310k0ztl",
+          "asset": "assets/data/e2e-polar-202612101732-a6f6b110.csv",
+          "title": {
+            "en": "Real E2E forces vs speed"
+          },
+          "caption": {
+            "en": "Real E2E test data, not real results."
+          },
+          "x": {
+            "key": "velocity",
+            "label": {
+              "en": "Velocity"
+            },
+            "unit": "m/s"
+          },
+          "series": [
+            {
+              "key": "drag",
+              "name": {
+                "en": "Drag"
+              },
+              "unit": "N",
+              "visible": true
+            },
+            {
+              "key": "lift",
+              "name": {
+                "en": "Lift"
+              },
+              "unit": "N",
+              "visible": true
+            }
+          ]
+        }
+      ],
       "related": [
         "p_j5f2w7hc"
       ],
@@ -1415,6 +1481,45 @@
       "kind": "image",
       "width": 640,
       "height": 360
+    },
+    "assets/img/q-photo-74f29cdf.jpg": {
+      "alt": {
+        "en": "Real E2E test photo (generated test pattern)"
+      },
+      "kind": "image",
+      "bytes": 463920,
+      "width": 2560,
+      "height": 1664,
+      "keepOriginal": false,
+      "uploadedAt": "2026-12-10T17:32:20.116Z"
+    },
+    "assets/img/cu-a-33af4d5f.png": {
+      "alt": {
+        "en": "Real E2E before image"
+      },
+      "kind": "image",
+      "bytes": 343559,
+      "width": 1600,
+      "height": 900,
+      "keepOriginal": true,
+      "uploadedAt": "2026-12-10T17:32:21.297Z"
+    },
+    "assets/img/cu-b-c30d9b4b.png": {
+      "alt": {
+        "en": "Real E2E after image"
+      },
+      "kind": "image",
+      "bytes": 129967,
+      "width": 1600,
+      "height": 900,
+      "keepOriginal": true,
+      "uploadedAt": "2026-12-10T17:32:22.153Z"
+    },
+    "assets/data/e2e-polar-202612101732-a6f6b110.csv": {
+      "kind": "csv",
+      "bytes": 540,
+      "keepOriginal": true,
+      "uploadedAt": "2026-12-10T17:32:23.290Z"
     }
   }
 }
