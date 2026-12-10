@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:19:38.204Z",
+  "updatedAt": "2026-12-10T16:18:45.025Z",
   "settings": {
     "name": {
       "en": "Mohammed Hashem"
@@ -9,7 +9,7 @@
       "en": "Engineering student · F1 aerodynamics"
     },
     "tagline": {
-      "en": "E2E second version"
+      "en": "E2E run 2026-12-10T16:18:44.212Z"
     },
     "bio": {
       "en": "[PLACEHOLDER: bio — edit in Admin → Settings → Bio]"
@@ -367,45 +367,6 @@
     "project.gallery": {
       "en": "Gallery"
     },
-    "project.compare": {
-      "en": "Before / after"
-    },
-    "compare.before": {
-      "en": "Before"
-    },
-    "compare.after": {
-      "en": "After"
-    },
-    "compare.slider": {
-      "en": "Drag to compare before and after"
-    },
-    "compare.value": {
-      "en": "{n}% {before}, {after} on the right"
-    },
-    "project.charts": {
-      "en": "Data"
-    },
-    "chart.table": {
-      "en": "Show the numbers as a table"
-    },
-    "chart.rows": {
-      "en": "{n} of {total} rows shown"
-    },
-    "chart.keys": {
-      "en": "Lines (tap to show or hide)"
-    },
-    "chart.keyHelp": {
-      "en": "Use the arrow keys to read the values."
-    },
-    "chart.loading": {
-      "en": "Loading data…"
-    },
-    "chart.error": {
-      "en": "The data for this chart could not be loaded."
-    },
-    "chart.empty": {
-      "en": "No data to show."
-    },
     "project.models": {
       "en": "3D model"
     },
@@ -417,12 +378,6 @@
     },
     "project.error3d": {
       "en": "The 3D model could not be loaded."
-    },
-    "project.preparing3d": {
-      "en": "Preparing the 3D model…"
-    },
-    "project.cancel3d": {
-      "en": "Cancel"
     },
     "project.wireframe": {
       "en": "Wireframe"
